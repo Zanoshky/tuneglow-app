@@ -178,7 +178,7 @@
 <p>Tap <code>Is there a way with a computer?</code> to read it. With USB debugging on, run this one time on a computer that is connected to the phone:</p>
 <pre class="conf"><code>adb shell pm grant com.zanoshky.tuneglow android.permission.DUMP</code></pre>
 <p>The check for Expert mode is free. Run <code>Check Expert mode</code> on the Insider page before you pay.</p>
-<p class="note">Android’s DUMP permission is wider than what Tuneglow needs. <b>This is a strong permission. Tuneglow uses it only to read the list of sounds that play.</b> It stores nothing from that list and sends nothing. You can take it back at any time: see below.</p>
+<p class="note">Android’s DUMP permission is wider than what Tuneglow needs. <b>This is a strong permission. Tuneglow uses it only to read which sounds play and which audio effects sit on them.</b> It stores nothing from it and sends nothing. You can take it back at any time: see below.</p>
 <h3>An app keeps its own sound</h3>
 <p>Sometimes an app carries an equalizer of its own, another equalizer app, or the last sound of Tuneglow from before Android restarted Tuneglow. Android can lose the volume of the phone when two equalizers meet on one app. So Tuneglow leaves that app alone. <code>Now</code> shows the badge <code>Not now</code> and the title <code>It keeps its own sound for now</code>. The line says that the app carries another equalizer or the last sound from before a restart, and that Tuneglow does not touch it, so the volume stays right. <code>Self check</code> shows the row <code>An app keeps its own sound</code>.</p>
 <ol class="steps"><li>Pause the app and press play again.</li><li>If the app has an equalizer of its own, switch that off, then close and open the app.</li></ol>
@@ -256,7 +256,7 @@
     <li><a href="https://github.com/Zanoshky/tuneglow-app/issues">Issues</a></li>
     <li><a href="https://github.com/Zanoshky/tuneglow-app/blob/main/LICENSE">License</a></li>
   </ul>
-  <p>This guide is for Tuneglow 1.5. Tuneglow is coming to Google Play. CC BY 4.0 covers the guide text and images. The Tuneglow app itself is proprietary. Marko Zanoski made it.</p>
+  <p>This guide is for Tuneglow 1.6. Tuneglow is coming to Google Play. CC BY 4.0 covers the guide text and images. The Tuneglow app itself is proprietary. Marko Zanoski made it.</p>
   </div>
 </footer>
 </div>
