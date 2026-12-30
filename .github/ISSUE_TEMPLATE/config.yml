@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: User guide
+    url: https://zanoshky.github.io/tuneglow-app/
+    about: Every screen, recipes and fixes for common problems.
+  - name: tuneglow.zanoski.com
+    url: https://tuneglow.zanoski.com
+    about: The Tuneglow website, with the privacy policy and contact details.

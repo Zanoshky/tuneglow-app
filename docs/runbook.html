@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Runbook · Tuneglow user guide</title>
+<meta name="description" content="Tuneglow problems and fixes: no change heard, a blocked output, a wrong guess, another equalizer, Expert mode setup and undo, Office hours that do not start, purchases and restore.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Runbook · Tuneglow user guide">
+<meta property="og:description" content="Tuneglow problems and fixes: no change heard, a blocked output, a wrong guess, another equalizer, Expert mode setup and undo, Office hours that do not start, purchases and restore.">
+<meta property="og:image" content="https://zanoshky.github.io/tuneglow-app/img/icon-192.png">
+<link rel="canonical" href="https://zanoshky.github.io/tuneglow-app/runbook.html">
+<meta property="og:url" content="https://zanoshky.github.io/tuneglow-app/runbook.html">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="img/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="index.html"><img src="img/icon-192.png" alt="" width="30" height="30"><span>tuneglow</span></a>
+  <nav class="nav" aria-label="Guide pages"><ul><li><a href="index.html"><span class="sr">1. </span>home</a></li><li><a href="guide.html"><span class="sr">2. </span>guide</a></li><li><a href="cookbook.html"><span class="sr">3. </span>cookbook</a></li><li><a href="runbook.html" aria-current="page"><span class="sr">4. </span>runbook</a></li><li><a href="faq.html"><span class="sr">5. </span>faq</a></li><li><a href="report.html"><span class="sr">6. </span>report a bug</a></li></ul></nav>
+</header>
+<div class="wrap">
+<main id="main">
+
+<div class="eyebrow">~/runbook</div>
+<h1>Runbook</h1>
+<div class="underline" aria-hidden="true"></div>
+<p class="lede">Something does not work? Find the symptom. Read why it happens. Follow the taps.</p>
+<div class="tiles one"><section class="tile" id="nochange" aria-labelledby="nochange-h"><div class="title" aria-hidden="true">symptom</div><h2 id="nochange-h">I hear no change</h2>
+<p><b>Why:</b> Four things cause this most often. Music starts flat, so a song can sound the same. Automatic may be off. Tuneglow may not see what plays. Or the output blocks effects.</p><p><b>Fix:</b></p><ol class="steps"><li>Press and hold <code>Hold to compare</code> on <code>Now</code>. If the sound changes while you hold, Tuneglow works. Music is meant to start flat.</li><li>Look at the badge on <code>Now</code>. <code>Off</code> means Automatic is off: open <code>Settings</code>, turn on <code>Automatic</code>, or switch the tile on. <code>Not active</code> means the output blocks effects.</li><li>Open <code>Settings</code>, <code>Self check</code>. A row that says <code>Needs a look</code> has one key that fixes it. <code>Give access</code> brings back notification access. <code>Take it back</code> fixes another equalizer.</li><li>Open <code>Apps</code> and check the app. <code>Off</code> or <code>Left alone</code> means Tuneglow leaves it as it is.</li><li>Run the <code>Sound check</code>. If it says <code>Blocked on this output</code>, go to the next symptom.</li></ol><p>Still nothing? Send a <a href="report.html">report</a> with the Self check result and the debug bundle.</p>
+</section>
+<section class="tile" id="blocked" aria-labelledby="blocked-h"><div class="title" aria-hidden="true">symptom</div><h2 id="blocked-h">Blocked on this output</h2>
+<p><b>Why:</b> Android decides what an app may change. Some phones, and some outputs, send the sound past every equalizer. Phones that send sound to LDAC headphones are one known case. Nothing is wrong with your headphones or with Tuneglow.</p><p><b>Fix:</b></p><ol class="steps"><li>Tap <code>Show the ways</code> on the card, or <code>See the ways</code> in <code>Self check</code>.</li><li>Try what <code>What works here</code> lists: the phone speaker, or the same headphones with another codec such as AAC. Change the codec in the Bluetooth settings of Android.</li><li>Run the <code>Sound check</code> again on the new output.</li><li>Expert mode is a third way (Insider). It can work on some phones that block the simple way. Run the free <code>Check Expert mode</code> on the Insider page first.</li></ol><p>If no way works, a purchase will not change it. Tuneglow cannot make Android allow an effect.</p>
+</section>
+<section class="tile" id="wrongguess" aria-labelledby="wrongguess-h"><div class="title" aria-hidden="true">symptom</div><h2 id="wrongguess-h">Tuneglow guessed wrong</h2>
+<p><b>Why:</b> Tuneglow guesses from a map of known apps, the app category and what the player says. A podcast with an album name, or a long music mix, can look like something else.</p><p><b>Fix:</b></p><ol class="steps"><li>Open <code>Now</code>. Under <code>Earlier today</code>, tap <code>Was one of these wrong?</code>, tap the row and pick the right sound.</li><li>Or open <code>Apps</code>, tap the app and pick a sound on <code>Which sound does it get?</code>.</li><li>When the card says <code>What is this?</code>, pick one. Tuneglow keeps the answer for this channel.</li></ol><p>Tuneglow keeps your choice. To go back to its own guess, pick <code>Automatic</code> for the app. To delete the artist and channel names you answered for, tap the app on <code>Apps</code> and tap <code>Forget my answers</code> in its sheet.</p>
+</section>
+<section class="tile" id="taken" aria-labelledby="taken-h"><div class="title" aria-hidden="true">symptom</div><h2 id="taken-h">Another equalizer took the effect</h2>
+<p><b>Why:</b> Android lets only one app hold an effect on a sound at one time. Another equalizer app, or a sound enhancer of the phone, may hold it.</p><p><b>Fix:</b></p><ol class="steps"><li>Open <code>Settings</code>, <code>Self check</code>. The row <code>Another equalizer</code> says <code>Another app took the effect. Turn that app’s equalizer off, then take it back.</code></li><li>Turn the other equalizer off, or turn off the sound effects in the sound settings of Android.</li><li>Back in Tuneglow, tap <code>Take it back</code>. The row says <code>Tuneglow asked for the effect again.</code></li></ol><p>If the other app takes the effect again, keep only one equalizer on.</p>
+</section>
+<section class="tile" id="expert" aria-labelledby="expert-h"><div class="title" aria-hidden="true">symptom</div><h2 id="expert-h">Expert mode: set it up, or undo it</h2>
+<p><b>Why:</b> Expert mode needs one step so that Tuneglow may read which sound belongs to which app. Some phones list no sounds that Tuneglow can use.</p><p><b>Fix:</b></p><ol class="steps"><li>Insider is needed. Open <code>Settings</code>, <code>Expert mode</code>. Without Insider the row opens the Insider page.</li><li>Step 1, <code>Shizuku or Shevery</code>. Follow the line under it: <code>Get Shizuku</code> or <code>Get Shevery</code> if it is not on the phone, <code>Open the helper</code> if it is not running, <code>Allow Tuneglow</code> when it waits for you. Wait for <code>Ready</code>.</li><li>Step 2, <code>Let it list the sounds</code>. Tap <code>Allow</code>. It says <code>Allowed</code>.</li><li>Step 3, <code>Sound check</code>. Tap <code>Check now</code>. It counts how many sounds Tuneglow can tell apart. In <code>Self check</code> the row <code>Expert mode</code> says <code>Working.</code> when all is well.</li></ol><p>Self check says <code>Android has not let Tuneglow list the sounds yet.</code> when a step is not done. Tap <code>Finish the setup</code>. If step 2 says <code>That did not work. Try the line for a computer.</code>, use the computer way. Self check says <code>This phone’s list has no numbers Tuneglow can use.</code> when the phone gives nothing to read. Expert mode cannot work there.</p>
+<p><b>With a computer:</b> run <code>adb shell pm grant com.zanoshky.tuneglow android.permission.DUMP</code> once. Some makers need one more switch first, such as USB debugging (Security settings) or turning permission monitoring off in the developer options.</p>
+<p><b>A strong permission:</b> Android’s DUMP permission is wider than what Tuneglow needs. Tuneglow uses it only to read the list of sounds that play.</p>
+<p><b>Undo:</b> open <code>Settings</code>, <code>Expert mode</code> and turn the switch on that page off. To take the permission back, run <code>adb shell pm revoke com.zanoshky.tuneglow android.permission.DUMP</code> on the computer, or remove Tuneglow.</p>
+</section>
+<section class="tile" id="office" aria-labelledby="office-h"><div class="title" aria-hidden="true">symptom</div><h2 id="office-h">Office hours do not start</h2>
+<p><b>Why:</b> Office hours needs Pro, the right day, the right time and an output that matches. Night wins over Office hours, and a sound you pick on Now wins over both.</p><p><b>Fix:</b></p><ol class="steps"><li>Open <code>Settings</code>, <code>Schedules</code>. If the row says <code>Pro</code>, Office hours is a Pro feature.</li><li>Check the switch <code>Office hours</code> is on, and the day is lit. Today must be one of the days.</li><li>Check <code>Time</code>. An end before the start means the next day.</li><li>Check <code>Where</code>. <code>Headphones only</code> does nothing on the phone speaker.</li><li>Night wins over Office hours and over the own rule of an app. A sound you pick on <code>Now</code> wins over Night, Office hours and the rule of the app, until that app has been silent for 10 minutes. Night that you switch on by hand is never kept as a rule.</li><li>Open <code>Self check</code>. Under <code>Battery limits</code>, tap <code>Open the setting</code> and let Tuneglow run freely. Android may stop it when the screen is off.</li><li>Check the time zone and the clock of the phone. Tuneglow uses them, also after summer time.</li></ol>
+</section>
+<section class="tile" id="purchases" aria-labelledby="purchases-h"><div class="title" aria-hidden="true">symptom</div><h2 id="purchases-h">Purchases and restore</h2>
+<p><b>Why:</b> Google Play takes every payment and tells Tuneglow what you own. A new phone, another Google account or a slow payment can hide a purchase.</p><p><b>Fix:</b></p><ol class="steps"><li>Use the Google account that paid. Open <code>Settings</code>, then <code>Pro</code> or <code>Insider</code>, and tap <code>Restore purchase</code>.</li><li><code>Payment pending. Pro unlocks once Google Play confirms it.</code> Wait. Some payment methods take time. The plan unlocks when Google Play confirms.</li><li><code>Google Play found no purchase on this account.</code> You are on another Google account. Switch to the one that paid.</li><li><code>Google Play is not reachable. Check the connection and try again.</code> Connect the phone to the internet, open the Google Play app, then try again.</li><li><code>Google Play does not list this for this account.</code> Update Google Play and try again. If it stays, write to support.</li></ol><p><b>Cancel Insider:</b> <code>Settings</code>, <code>Insider</code>, <code>Cancel the monthly plan in Google Play</code>. Google Play opens on your plan. Cancel there. The monthly plan does not include Pro. Insider Lifetime does not renew.</p>
+<p><b>Refunds:</b> Google Play handles them. Ask from your order history in Google Play. For help, write to <a href="mailto:support@zanoski.com">support@zanoski.com</a>.</p>
+</section>
+<section class="tile" id="access" aria-labelledby="access-h"><div class="title" aria-hidden="true">symptom</div><h2 id="access-h">Tuneglow does not see what plays</h2>
+<p><b>Why:</b> Notification access is off, or Android took it back after an update or a restart.</p><p><b>Fix:</b></p><ol class="steps"><li>Look at <code>Now</code>. The card says <code>Your choice</code>, <code>Tuneglow cannot see what plays</code> and the badge <code>By hand</code>.</li><li>Open <code>Settings</code>, <code>Self check</code>. The row <code>Access to what plays</code> says <code>Tuneglow cannot see which app plays. You pick the sound by hand.</code></li><li>Tap <code>Give access</code>. In the Android list, turn Tuneglow on.</li><li>Play something again and open <code>Now</code>.</li></ol><p>Tuneglow reads only media players with this access. It reads no message.</p>
+</section>
+<section class="tile" id="battery" aria-labelledby="battery-h"><div class="title" aria-hidden="true">symptom</div><h2 id="battery-h">Tuneglow stops when the screen is off</h2>
+<p><b>Why:</b> Android may stop apps in the background to save battery. Some phone makers do this hard.</p><p><b>Fix:</b></p><ol class="steps"><li>Open <code>Settings</code>, <code>Self check</code>. The row <code>Battery limits</code> says <code>Android may stop Tuneglow when the screen is off. Let it run freely.</code></li><li>Tap <code>Open the setting</code> and let Tuneglow run freely.</li></ol>
+</section></div>
+</main>
+<footer>
+  <div class="tile quiet">
+  <ul>
+    <li><a href="https://tuneglow.zanoski.com">tuneglow.zanoski.com</a></li>
+    <li><a href="https://tuneglow.zanoski.com/privacy">Privacy</a></li>
+    <li><a href="https://tuneglow.zanoski.com/terms">Terms</a></li>
+    <li><a href="https://github.com/Zanoshky/tuneglow-app/issues">Issues</a></li>
+    <li><a href="https://github.com/Zanoshky/tuneglow-app/blob/main/LICENSE">License</a></li>
+  </ul>
+  <p>This guide is for Tuneglow 1.0. Tuneglow is coming to Google Play. CC BY 4.0 covers the guide text and images. The Tuneglow app itself is proprietary. Marko Zanoski made it.</p>
+  </div>
+</footer>
+</div>
+</body>
+</html>
