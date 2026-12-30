@@ -72,9 +72,13 @@
 <section class="tile" id="access" aria-labelledby="access-h"><div class="title" aria-hidden="true">symptom</div><h2 id="access-h">Tuneglow does not see what plays</h2>
 <p><b>Why:</b> Notification access is off, or Android took it back after an update or a restart.</p><p><b>Fix:</b></p><ol class="steps"><li>Look at <code>Now</code>. The card says <code>Your choice</code>, <code>Tuneglow cannot see what plays</code> and the badge <code>By hand</code>.</li><li>Open <code>Settings</code>, <code>Self check</code>. The row <code>Access to what plays</code> says <code>Tuneglow cannot see which app plays. You pick the sound by hand.</code></li><li>Tap <code>Give access</code>. In the Android list, turn Tuneglow on.</li><li>Play something again and open <code>Now</code>.</li></ol><p>Tuneglow reads only media players with this access. It reads no message.</p>
 </section>
+<section class="tile" id="restart" aria-labelledby="restart-h"><div class="title" aria-hidden="true">symptom</div><h2 id="restart-h">Tuneglow does nothing after a restart</h2>
+<p><b>Why:</b> Some phones, Xiaomi, Redmi and POCO above all, do not start an app by themselves unless you allow it. Without Autostart, the phone does not let the system start Tuneglow. So after a restart, an update or when the phone closes it, Tuneglow does nothing until you open it. Notification access alone is not enough on those phones.</p><p><b>Fix:</b></p><ol class="steps"><li>Open <code>Settings</code>, then <code>Start by itself</code>. The value says <code>Off</code> or <code>Check</code>.</li><li>Find Tuneglow in the list and switch it on. The Autostart page of Tuneglow then says <code>Autostart is on</code>.</li><li>Open <code>Settings</code>, <code>Self check</code>. The row <code>Starting by itself</code> goes away when the phone starts Tuneglow. If it stays, tap <code>Open the setting</code>.</li><li>If the phone still closes Tuneglow, also set Battery saver to No restrictions for Tuneglow. See <a href="#battery">the next symptom</a>.</li></ol>
+<p>Until then, Tuneglow starts when you open it. On other phones, allow Tuneglow to run in the background in the settings.</p>
+</section>
 <section class="tile" id="battery" aria-labelledby="battery-h"><div class="title" aria-hidden="true">symptom</div><h2 id="battery-h">Tuneglow stops when the screen is off</h2>
 <p><b>Why:</b> Android may stop apps in the background to save battery. Some phone makers do this hard.</p><p><b>Fix:</b></p><ol class="steps"><li>Open <code>Settings</code>, <code>Self check</code>. The row <code>Battery limits</code> says <code>Android may stop Tuneglow when the screen is off. Let it run freely.</code></li><li>Tap <code>Open the setting</code> and let Tuneglow run freely.</li><li>On Xiaomi phones, set Battery saver to No restrictions for Tuneglow.</li></ol>
-<p>Only notification access is needed. There is no other Android setting to change.</p>
+<p>Battery saver is an extra. On Xiaomi, Redmi and POCO phones, Tuneglow also needs Autostart: see <a href="#restart">the symptom above</a>.</p>
 </section></div>
 </main>
 <footer>
@@ -86,7 +90,7 @@
     <li><a href="https://github.com/Zanoshky/tuneglow-app/issues">Issues</a></li>
     <li><a href="https://github.com/Zanoshky/tuneglow-app/blob/main/LICENSE">License</a></li>
   </ul>
-  <p>This guide is for Tuneglow 1.2. Tuneglow is coming to Google Play. CC BY 4.0 covers the guide text and images. The Tuneglow app itself is proprietary. Marko Zanoski made it.</p>
+  <p>This guide is for Tuneglow 1.3. Tuneglow is coming to Google Play. CC BY 4.0 covers the guide text and images. The Tuneglow app itself is proprietary. Marko Zanoski made it.</p>
   </div>
 </footer>
 </div>
