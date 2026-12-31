@@ -7,7 +7,7 @@
 <p align="center">The equalizer that knows what you play. It finds the app that plays and sets film, music, podcast or game sound by itself.</p>
 
 <p align="center">
-  <b>Coming to Google Play</b> ·
+  <b><a href="https://play.google.com/store/apps/details?id=com.zanoshky.tuneglow">Get it on Google Play</a></b> ·
   <a href="https://tuneglow.zanoski.com"><b>tuneglow.zanoski.com</b></a> ·
   <a href="https://zanoshky.github.io/tuneglow-app/"><b>User guide</b></a> ·
   <a href="https://github.com/Zanoshky/tuneglow-app/issues/new/choose"><b>Report a bug</b></a>
