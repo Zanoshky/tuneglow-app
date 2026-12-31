@@ -19,7 +19,7 @@ Some phones and some outputs block equalizers. Tuneglow has a sound check that s
 
 ## Quick start
 
-1. Install Tuneglow from Google Play when it is there. It runs on Android 10 and up.
+1. Install Tuneglow from [Google Play](https://play.google.com/store/apps/details?id=com.zanoshky.tuneglow). It runs on Android 10 and up.
 2. Open it and tap Start.
 3. On the page See what plays, tap Agree and open the setting. Turn Tuneglow on in the Android list.
 4. Run the Sound check for the output you use.
